@@ -3,93 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Ontdek hoe AI kan meelezen met je manuscript en je kan helpen bij de redactie, de flaptekst en de voorbereiding van je eigen uitgave.">
-  <title>Zelf je boek uitgeven met AI | Vartani Press</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>Zelf je boek uitgeven | Vartani Uitgeverij</title>
+  <link rel="canonical" href="https://vartanistudio.com/ai/index.html">
+  <script>location.replace('../ai/index.html' + (['#demo','#fragment'].includes(location.hash) ? '#redactie' : '#uitgeverij'))</script>
+  <noscript><meta http-equiv="refresh" content="0;url=../ai/index.html#uitgeverij"></noscript>
 </head>
-<body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="../index.html" aria-label="Vartani, naar home"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" stroke="currentColor" fill="none"/><path d="M25 10l-4 11-11 5 5-11Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#f8f6f0"/></svg>Vartani</a>
-      <nav class="nav" aria-label="Hoofdmenu">
-        <a href="../index.html">Home</a>
-        <a href="../ai/index.html">AI voor bedrijven</a>
-        <a href="index.html" aria-current="page">Boek uitgeven</a>
-        <a href="https://globo.vartanistudio.com/">Talencursus</a>
-      </nav>
-    </div>
-  </header>
-  <main>
-    <section class="subhero wrap">
-      <a class="crumb" href="../index.html#explore">Terug naar Vartani</a>
-      <div class="subhero-grid">
-        <div>
-          <p class="tag">Vartani Press · Uitgeverij</p>
-          <h1>Je eigen boek uitgeven.</h1>
-          <p class="large">Hoe maak je van je manuscript een boek dat nog steeds klinkt als jij? Bij Vartani Press leest AI met je mee, van de eerste versie tot de laatste drukproef. Jij hebt het laatste woord.</p>
-          <a class="button ghost" href="#demo">Kies de openingszin</a>
-        </div>
-        <section id="demo" class="demo pressdemo" aria-labelledby="demo-h">
-          <p class="tag">Redactievoorbeeld · fictief boek</p>
-          <div class="booktop">
-            <div class="book" aria-hidden="true"><strong>De weg<br>tussen<br>plekken</strong><small>VARTANI PRESS</small></div>
-            <div>
-              <h2 id="demo-h">De weg tussen plekken</h2>
-              <p>AI stelt voor om met haar vertrek te beginnen. Welke zin past bij het verhaal dat jij wilt vertellen?</p>
-            </div>
-          </div>
-          <fieldset class="edits">
-            <legend>Kies je openingszin</legend>
-            <label>
-              <input type="radio" name="opening" checked>
-              <span><strong>Origineel</strong><span>De eerste ansichtkaart bereikte haar toen ze al vertrokken was.</span></span>
-            </label>
-            <label>
-              <input type="radio" name="opening">
-              <span><strong>Voorstel van AI</strong><span>Ze was al weg toen de eerste ansichtkaart kwam.</span></span>
-            </label>
-          </fieldset>
-          <details id="fragment">
-            <summary>Lees de proefopening</summary>
-            <p><span id="first-line"></span> Er stond een haven in de winter op, boten op hun zij en één licht achter het raam van de bakker. Op de achterkant stond <em>‘Je hoeft niet de hele route te kennen om de eerste stap te zetten.’</em></p>
-          </details>
-        </section>
-      </div>
-    </section>
-    <section class="steps wrap" aria-label="Van manuscript naar eigen uitgave">
-      <article>
-        <h3>Je verhaal ordenen</h3>
-        <p>Laat AI de gebeurtenissen per hoofdstuk op een rij zetten. Klopt de volgorde nog als je een scène verplaatst?</p>
-      </article>
-      <article>
-        <h3>Je tekst verfijnen</h3>
-        <p>AI signaleert herhaling, spelfouten en wisselingen in de vertelstem. Soms is een herhaling precies wat je bedoelt. Dan laat je die staan.</p>
-      </article>
-      <article>
-        <h3>Je uitgave voorbereiden</h3>
-        <p>Kies voor een e‑boek, een papieren boek of allebei. Met AI kun je versies van je flaptekst vergelijken en de proef op fouten nalopen.</p>
-      </article>
-    </section>
-  </main>
-  <footer class="foot">
-    <div class="wrap">
-      <a class="brand" href="../index.html" aria-label="Vartani, naar home"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" stroke="currentColor" fill="none"/><path d="M25 10l-4 11-11 5 5-11Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#f8f6f0"/></svg>Vartani</a>
-      <p>Vartani Studio · conceptversie</p>
-    </div>
-  </footer>
-  <script>
-    const fragment = document.getElementById('fragment');
-    const choices = document.querySelector('.edits');
-    function previewOpening() {
-      const selection = choices.querySelector('input:checked');
-      document.getElementById('first-line').textContent = selection.labels[0].querySelector('strong + span').textContent;
-    }
-    choices.addEventListener('change', () => {
-      previewOpening();
-      fragment.open = true;
-    });
-    previewOpening();
-  </script>
-</body>
+<body><a href="../ai/index.html#uitgeverij">Naar Vartani Uitgeverij</a></body>
 </html>

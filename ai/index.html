@@ -3,253 +3,348 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Vartani ontwerpt en bouwt AI-assistenten voor websites en klantenservice: antwoorden uit uw eigen bronnen, koppelingen met uw systemen en een nette overdracht aan uw team.">
-  <title>AI-oplossingen voor bedrijven | Vartani Studio</title>
-  <link rel="stylesheet" href="../style.css">
+  <title>AI voor de reisbranche en zelf je boek uitgeven | Vartani Studio</title>
+  <link rel="icon" href="../kompas.svg" type="image/svg+xml">
+  <meta name="description" content="Probeer de AI-assistent voor campings, hotels en reisorganisaties. Of ontdek bij Vartani Uitgeverij hoe je met AI je eigen boek redigeert en uitgeeft.">
+  <link rel="canonical" href="https://vartanistudio.com/ai/index.html">
+  <meta name="theme-color" content="#faf8f1">
+  <meta property="og:title" content="Vartani AI &amp; Vartani Uitgeverij">
+  <meta property="og:description" content="Een vraag van een gast. De eerste zin van je boek. Probeer zelf hoe AI kan meedenken.">
+  <meta property="og:image" content="https://vartanistudio.com/ai/studio.webp">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vartanistudio.com/ai/index.html">
   <link rel="stylesheet" href="ai.css">
+  <script defer src="studio.js"></script>
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="../index.html" aria-label="Vartani, naar home"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" stroke="currentColor" fill="none"/><path d="M25 10l-4 11-11 5 5-11Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#f8f6f0"/></svg>Vartani</a>
-      <nav class="nav" aria-label="Hoofdmenu">
-        <a href="../index.html">Home</a>
-        <a href="index.html" aria-current="page">AI voor bedrijven</a>
-        <a href="../press/index.html">Boek uitgeven</a>
-        <a href="https://globo.vartanistudio.com/">Talencursus</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="compass" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" stroke="currentColor" fill="none" stroke-width="1.5"/><path d="M29 10 23 23 11 30 17 17Z" fill="currentColor"/><circle cx="20" cy="20" r="2" fill="var(--paper)"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5ZM8 10h8m-8 4h5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="m3 21 5-1L21 7l-4-4L4 16ZM14 6l4 4M4 16l4 4"/></symbol>
+  </svg>
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../" aria-label="Vartani Studio, home"><svg aria-hidden="true"><use href="#compass"/></svg>Vartani</a>
+      <nav aria-label="Hoofdmenu">
+        <a href="#ai" data-route="ai">Vartani AI</a>
+        <a href="#uitgeverij" data-route="uitgeverij">Uitgeverij</a>
+        <a href="https://globo.vartanistudio.com/">Talencursus<svg class="icon external" aria-hidden="true"><use href="#arrow"/></svg></a>
       </nav>
+      <a class="action outline company" href="#check">Doe de AI-check <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="action outline writer" href="#boekplan">Maak je boekplan <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </header>
-  <main>
-    <section class="ai-intro wrap" aria-labelledby="ai-title">
-      <div>
-        <p class="tag">Vartani AI · voor bedrijven</p>
-        <h1 id="ai-title">AI-klantenservice die <em>klopt.</em></h1>
-        <p class="large">Vartani ontwerpt en bouwt AI-assistenten voor websites en klantenservice. Ze beantwoorden vragen uit uw eigen bronnen, voeren afgebakende taken uit in uw systemen en dragen een gesprek over aan uw team zodra dat beter is.</p>
-        <div class="ai-actions">
-          <a class="button" href="#contact">Plan een kennismaking</a>
-          <a href="#werkwijze">Bekijk de werkwijze</a>
-        </div>
-      </div>
-      <figure class="workspace">
-        <img src="studio.webp" width="1402" height="1122" alt="Laptop met een campingwebsite op een bureau aan de Middellandse Zee" fetchpriority="high">
-      </figure>
-    </section>
-
-    <section class="offer wrap" id="aanbod" aria-labelledby="offer-h">
-      <div class="section-head">
-        <p class="tag">Wat Vartani bouwt</p>
-        <h2 id="offer-h">Van eerste vraag tot overdracht.</h2>
-      </div>
-      <div class="offer-grid">
-        <article>
-          <h3>AI-assistent op uw website</h3>
-          <p>Een team van gespecialiseerde agents, elk met een eigen taak: kennisvragen, productinformatie, boekingen, klachten. Meertalig, in uw toon.</p>
-        </article>
-        <article>
-          <h3>Koppelingen met uw systemen</h3>
-          <p>Gegevens opzoeken en wijzigen in uw boekings- of klantsysteem. Elke wijziging pas na bevestiging door de klant, en daarna gecontroleerd.</p>
-        </article>
-        <article>
-          <h3>Overdracht aan uw team</h3>
-          <p>Met openingstijden, feestdagen en bezetting. Naar livechat, WhatsApp of e-mail, met de context erbij zodat niemand de vraag opnieuw hoeft te stellen.</p>
-        </article>
-        <article>
-          <h3>Kwaliteit en rapportage</h3>
-          <p>Elk gesprek beoordeeld met vaste regels en een eigen beoordelingskader. Een dagelijks rapport laat zien wat goed ging en wat beter moet.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="method" id="werkwijze" aria-labelledby="method-h">
-      <div class="wrap method-grid">
+  <main id="inhoud">
+    <article id="ai" tabindex="-1" aria-labelledby="ai-title">
+      <section class="hero wrap">
         <div>
-          <p class="tag">Werkwijze</p>
-          <h2 id="method-h">Vijf stappen, geen verrassingen.</h2>
-          <p>Elke stap levert iets op dat u kunt controleren voordat de volgende begint.</p>
-        </div>
-        <ol class="method-steps">
-          <li><span><strong>Analyse.</strong> Welke vragen komen binnen, welke bronnen zijn betrouwbaar en wat moet altijd bij een mens blijven?</span></li>
-          <li><span><strong>Ontwerp.</strong> Routes, regels en overdrachtsmomenten vastgelegd in een schema dat uw team kan lezen.</span></li>
-          <li><span><strong>Bouw.</strong> Agents, prompts en koppelingen, met afgeschermde sleutels en persoonsgegevens.</span></li>
-          <li><span><strong>Test.</strong> Een vaste testset met verwachte uitkomsten, binnen en buiten openingstijden, vóór elke publicatie.</span></li>
-          <li><span><strong>Livegang en beheer.</strong> Dagelijkse beoordeling van echte gesprekken en een concrete verbeterlijst.</span></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="principles wrap" aria-labelledby="principles-h">
-      <div class="section-head">
-        <p class="tag">Uitgangspunten</p>
-        <h2 id="principles-h">Betrouwbaar boven slim.</h2>
-      </div>
-      <ul class="principle-list">
-        <li><strong>Geen verzinsels.</strong> De assistent antwoordt uit uw bronnen. Staat het er niet, dan zegt hij dat en schakelt hij een collega in.</li>
-        <li><strong>Vaste routes.</strong> Welke vraag naar welke specialist gaat, ligt vast in regels, niet in het geluk van het taalmodel.</li>
-        <li><strong>Mens waar het moet.</strong> Annuleren, klachten of verdrietig nieuws gaan naar uw team, met de juiste toon.</li>
-        <li><strong>Meetbaar vanaf dag één.</strong> U ziet niet alleen hoeveel gesprekken er zijn, maar ook of de klant echt geholpen is.</li>
-      </ul>
-    </section>
-
-<section class="privacy" id="privacy" aria-labelledby="privacy-h">
-      <div class="wrap privacy-grid">
-        <div>
-          <p class="tag">Privacy en AVG</p>
-          <h2 id="privacy-h">Klantgegevens blijven van u.</h2>
-          <p>Een AI-assistent verwerkt persoonsgegevens. Daarom leggen we vóór de bouw vast waar die gegevens heen gaan, wie ze ziet en hoe lang ze blijven bestaan.</p>
-        </div>
-        <ul class="privacy-list">
-          <li><strong>Opslag in de EU.</strong> We kiezen platforms en modellen die in Europa draaien, en zetten elke uitzondering zwart op wit.</li>
-          <li><strong>Verborgen voor het model.</strong> Telefoonnummers, e-mailadressen en bankgegevens worden afgeschermd voordat een taalmodel ze ziet.</li>
-          <li><strong>Geen training op uw data.</strong> Gesprekken en kennis worden niet gebruikt om modellen te trainen.</li>
-          <li><strong>Bewaartermijn op maat.</strong> U bepaalt hoe lang gesprekken bewaard blijven, ook in rapportages en exports.</li>
-          <li><strong>Alle verwerkers in beeld.</strong> Een overzicht van elke partij die gegevens verwerkt, met locatie en verwerkersovereenkomst. Klaar voor uw verwerkingsregister.</li>
-          <li><strong>Sleutels niet in de browser.</strong> Toegang tot uw systemen loopt via afgeschermde sleutels, en elke schrijfactie wordt vastgelegd.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="demo" aria-labelledby="demo-h">
-      <div class="wrap practice">
-        <div>
-          <p class="tag">Probeer het zelf</p>
-          <h2 id="demo-h">Zie hoe de assistent beslist.</h2>
-          <p>Een gast heeft een week geboekt op een camping bij Marseille. Kies een vraag: de assistent antwoordt zelf, zoekt het na of geeft de vraag door.</p>
-          <p class="route-note">Dit is een fictieve camping. De antwoorden in deze demo zijn vooraf geschreven.</p>
-        </div>
-        <div class="reception">
-          <div class="choices" role="group" aria-label="Kies een vraag aan de receptie">
-            <button type="button" data-demo="checkin" aria-pressed="true">Hoe laat kan ik inchecken?</button>
-            <button type="button" data-demo="sunday" aria-pressed="false">En op zondag?</button>
-            <button type="button" data-demo="cot" aria-pressed="false">Kan er een kinderbedje bij?</button>
-          </div>
-          <div id="ai-result" role="status" aria-atomic="true">
-            <strong class="tag"></strong>
-            <p class="reply"></p>
-            <p class="reason"></p>
+          <p class="label">Vartani AI voor de reisbranche</p>
+          <h1 id="ai-title">De receptie sluit.<br><em>De vragen blijven.</em></h1>
+          <p class="intro">Vartani bouwt AI-assistenten voor campings, hotels en reisorganisaties. Ook na sluitingstijd krijgen uw gasten antwoord op basis van uw eigen informatie.</p>
+          <div class="actions">
+            <a class="action" href="#demo"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg> Probeer de assistent</a>
+            <a class="link" href="#aanbod">Wat we bouwen <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </div>
-      </div>
-    </section>
+        <figure>
+          <img src="studio.webp" width="1402" height="1122" alt="Laptop met een campingwebsite bij een open raam aan de Middellandse Zee" fetchpriority="high">
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#chat"/></svg>“We staan in de file. Kunnen we er straks nog in?”</figcaption>
+        </figure>
+      </section>
 
-    <section class="guides wrap" id="gidsen" aria-labelledby="guide-title">
-      <div>
-        <p class="tag">Kennis · gratis</p>
-        <h2 id="guide-title">Is uw website klaar voor AI?</h2>
-        <p>Drie werkvormen die we ook in de analyse gebruiken. Probeer ze met één pagina van uw eigen website.</p>
-      </div>
-      <div class="lessons">
-        <details class="guide">
-          <summary>Welke vragen kun je aan AI overlaten?</summary>
-          <p>Neem vijf vragen die bezoekers vaak stellen. Zoek voor elke vraag het antwoord op je website. Voor openingstijden is één pagina vaak genoeg. Om een reservering te wijzigen heb je ook toegang tot de boeking nodig.</p>
-          <p>Plak de vragen en de bijbehorende openbare webtekst onder deze opdracht.</p>
-          <blockquote>Beoordeel elke vraag met alleen de tekst hieronder. Geef per vraag een kort antwoord en citeer de zin die je antwoord ondersteunt. Ontbreekt er informatie? Benoem dan wat een medewerker moet uitzoeken.</blockquote>
-          <p>Lees de citaten terug in de bron. Bij welke vragen zou je het antwoord zo aan een bezoeker durven geven?</p>
-        </details>
-        <details class="guide" id="same-question">
-          <summary>Hoe spoor je ontbrekende informatie op?</summary>
-          <p>Een gast vraagt of de inchecktijd ook op zondag geldt. Vergelijk wat een collega weet met wat AI op de aankomstpagina kan vinden.</p>
-          <div class="compare-grid">
-            <article class="compare-card">
-              <p class="tag">Vraag aan de receptie</p>
-              <h3>Ken je de uitzonderingen?</h3>
-              <blockquote>“Op de site staat dat gasten vanaf 15.00 uur kunnen inchecken. Geldt dat elke dag?”</blockquote>
-              <details>
-                <summary>Lees de reactie van je collega</summary>
-                <p>“Goed dat je het vraagt. Op zondag begint het inchecken later. Ik zoek de precieze tijd even op.”</p>
-              </details>
-            </article>
-            <article class="compare-card compare-ai">
-              <p class="tag">Opdracht aan AI</p>
-              <h3>Wat staat er op de site?</h3>
-              <blockquote>“Zet de inchecktijd in de eerste zin. Gebruik alleen de aankomstpagina als bron. Geef aan of de pagina iets over zondag vermeldt.”</blockquote>
-              <details>
-                <summary>Lees het voorbeeldantwoord</summary>
-                <p>“Je kunt vanaf 15.00 uur inchecken.”</p>
-                <p>De aankomstpagina vermeldt geen aparte inchecktijd voor zondag.</p>
-              </details>
-            </article>
+      <section id="demo" class="theatre">
+        <div class="wrap split">
+          <div>
+            <p class="label">Probeer de assistent</p>
+            <h2>Het is 21.10 uur.<br>Een gast appt.</h2>
+            <p>Kies een vraag en kijk wat er bij de receptie van deze fictieve camping in Frankrijk terechtkomt.</p>
+            <div class="choices" role="group" aria-label="Kies een vraag" data-choices="demo">
+              <button type="button" aria-pressed="true" aria-controls="laat">We komen pas om 22.00 uur aan.</button>
+              <button type="button" aria-pressed="false" aria-controls="zondag">Hoe laat kan ik zondag inchecken?</button>
+              <button type="button" aria-pressed="false" aria-controls="bed">Kan er een kinderbedje bij?</button>
+            </div>
+            <small>De antwoorden in dit voorbeeld zijn vooraf geschreven.</small>
           </div>
-          <p class="compare-note">Laat de receptie de zondagstijd bevestigen en werk de aankomstpagina bij. Dan kan de assistent ook gasten die op zondag aankomen het juiste tijdstip geven.</p>
-          <p class="route-note">Dit voorbeeld is geïnspireerd op <a href="https://www.youtube.com/watch?v=2zvvQj9ezWg">de uitleg van PREP door Vinh Giang</a> (Engels).</p>
-          <p>Probeer dit nu met je eigen pagina.</p>
-          <blockquote>Lees de webtekst hieronder als een nieuwe klant. Bedenk drie concrete situaties waarin een regel misschien anders uitpakt. Formuleer per situatie één vraag voor mijn team. Laat open wat je uit de tekst niet kunt afleiden.</blockquote>
-        </details>
-        <details class="guide">
-          <summary>Hoe draag je een gesprek goed over?</summary>
-          <p>Stel dat de gast al heeft verteld dat er een kinderbedje nodig is. Welke gegevens heeft je collega dan nog nodig om te kijken of er een vrij is?</p>
-          <p>Schrijf een kort fictief gesprek en plak het onder de opdracht.</p>
-          <blockquote>Schrijf een korte reactie aan de gast waarin je uitlegt wat de receptie gaat controleren. Maak daarna een interne notitie met de vraag, de bekende gegevens en de openstaande punten. Bevestig alleen wat in het gesprek al is afgesproken.</blockquote>
-          <p>Laat een collega de notitie lezen. Kan die meteen verder zonder de gast opnieuw te vragen wat er nodig is?</p>
-        </details>
-      </div>
-    </section>
-    <section class="contact" id="contact" aria-labelledby="contact-h">
-      <div class="wrap">
-        <p class="tag">Kennismaken</p>
-        <h2 id="contact-h">Welke vraag krijgt uw team elke dag opnieuw?</h2>
-        <p class="large">Begin daar. In een kennismaking bekijken we samen welke vragen een assistent kan overnemen en welke bij uw team blijven.</p>
-        <!-- TODO: contactadres of boekingslink van Agnetha invullen -->
-        <p class="route-note">Contactgegevens volgen.</p>
-      </div>
-    </section>
+          <div class="proof" aria-live="polite" aria-atomic="true">
+            <p class="byline"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg> Antwoord aan de gast</p>
+            <div id="laat">
+              <blockquote>“Ja, dat lukt nog. Tot 23.00 uur kun je met de code uit je aankomstmail de slagboom openen. De sleutel ligt in het kluisje naast de receptie. Rij voorzichtig!”</blockquote>
+              <h3>De assistent antwoordt zelf</h3>
+              <p>Op de aankomstpagina staan de toegangstijden en de instructies voor de sleutel. De receptie hoeft hier morgen niet op terug te komen.</p>
+            </div>
+            <div id="zondag">
+              <blockquote>“Op de site staat dat je vanaf 15.00 uur kunt inchecken. Of dat ook voor zondag geldt, vraag ik voor je na zodra de receptie open is.”</blockquote>
+              <h3>Er ontbreekt een uitzondering</h3>
+              <p>De receptie krijgt de vraag over zondag. Na bevestiging kan uw team de aankomstpagina aanvullen. Daar heeft de volgende gast ook iets aan.</p>
+            </div>
+            <div id="bed">
+              <blockquote>“Ik zet je vraag klaar voor de receptie. Die kijkt morgenochtend of er voor jouw verblijf nog een bedje vrij is. Je krijgt van hen de bevestiging.”</blockquote>
+              <h3>De receptie neemt het over</h3>
+              <p>De gast is hier al ingelogd. De receptie ziet bij de boeking wat ze moet controleren. Pas als er een bedje is gereserveerd, mag de gast erop rekenen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap split reading" id="aanbod">
+        <div>
+          <p class="label">Wat we bouwen</p>
+          <h2>Een assistent die weet wanneer hij u nodig heeft.</h2>
+          <p>We beginnen bij de vragen die uw team vandaag al beantwoordt. U bepaalt waar de assistent bij mag en wanneer een collega het gesprek overneemt.</p>
+          <a class="link" href="#check">Waar kunt u beginnen? <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="index">
+          <details open>
+            <summary>Een aanspreekpunt op uw website</summary>
+            <p>Een gezin vraagt in het Duits of de hond mee mag. De assistent gebruikt de huisregels van de gekozen accommodatie en antwoordt in het Duits. Ontbreekt het type huisje? Dan vraagt hij eerst welk huisje het gezin op het oog heeft.</p>
+          </details>
+          <details>
+            <summary>Koppelingen met uw reserveringssysteem</summary>
+            <p>Een gast wil een nacht bijboeken. We onderzoeken of uw systeem beschikbaarheid en prijs kan doorgeven. Een wijziging vraagt altijd om toestemming van de gast en een bevestiging uit uw systeem.</p>
+          </details>
+          <details>
+            <summary>Overdracht aan een collega</summary>
+            <p>Een klacht, een annulering of verdrietig nieuws vraagt om persoonlijk contact. We richten de overdracht in voor uw kanalen, zoals livechat of e-mail. Uw collega ziet de vraag, wat de gast al vertelde en wat nog openstaat.</p>
+          </details>
+          <details>
+            <summary>Inzicht in terugkerende vragen</summary>
+            <p>We brengen in kaart waar gasten vastlopen. Vragen ze telkens waar de sleutel ligt? Dan kan één extra zin in de aankomstmail meer doen dan een langer chatgesprek.</p>
+          </details>
+          <details id="werkwijze">
+            <summary>Van eerste proef tot dagelijks gebruik</summary>
+            <p>We kiezen samen één onderwerp, leggen de bronnen en de uitzonderingen vast en bouwen een proefversie. Uw medewerkers testen die met herkenbare situaties, ook buiten openingstijden. Na uw akkoord gaat de assistent live en spreken we af hoe we de gesprekken beoordelen en bijsturen.</p>
+          </details>
+          <details id="privacy">
+            <summary>Wie ziet de gegevens van uw gasten?</summary>
+            <p>Vooraf brengen we in kaart welke leveranciers gegevens verwerken, waar de opslag plaatsvindt en hoe lang gegevens bewaard blijven. We bespreken Europese opslag, afspraken over modeltraining en toegang tot rapportages.</p>
+            <p>We bepalen welke persoonsgegevens we kunnen weglaten of afschermen en welke handelingen we moeten vastleggen. Toegang tot uw boekingssysteem regelen we via de server.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="planner" id="check"><span id="contact"></span>
+        <div class="wrap split">
+          <div>
+            <p class="label">De AI-check</p>
+            <h2>Met welke vraag begint u?</h2>
+            <p>Kies één terugkerende vraag van uw gasten. Beantwoord drie korte vragen en u krijgt een proefopzet voor uw team.</p>
+            <small>Uw keuzes blijven in deze browser.</small>
+          </div>
+          <form data-plan="ai">
+            <fieldset>
+              <legend>Waar gaat de vraag over?</legend>
+              <label><input type="radio" name="topic" value="arrival" checked>Aankomst</label>
+              <label><input type="radio" name="topic" value="stay">Faciliteiten</label>
+              <label><input type="radio" name="topic" value="change">Boeking wijzigen</label>
+            </fieldset>
+            <fieldset>
+              <legend>Waar staat het antwoord?</legend>
+              <label><input type="radio" name="source" value="web" checked>Op de website</label>
+              <label><input type="radio" name="source" value="desk">In ons systeem</label>
+              <label><input type="radio" name="source" value="team">Een collega weet het</label>
+            </fieldset>
+            <fieldset>
+              <legend>Is het antwoord voor iedere gast hetzelfde?</legend>
+              <label><input type="radio" name="scope" value="all" checked>Ja</label>
+              <label><input type="radio" name="scope" value="some">Er zijn uitzonderingen</label>
+              <label><input type="radio" name="scope" value="one">Het hangt af van de boeking</label>
+            </fieldset>
+            <button type="submit" class="action">Bekijk uw proefopzet <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </form>
+        </div>
+      </section>
+
+      <section id="gidsen" class="wrap split reading">
+        <div>
+          <p class="label">Aan de slag</p>
+          <h2>Test het met uw eigen website.</h2>
+          <p>Gebruik deze opdrachten in een AI-tool naar keuze. Werk met openbare webteksten en verzonnen vragen. Laat klantgegevens weg.</p>
+        </div>
+        <div class="index">
+          <details>
+            <summary>Welke vragen kan de website al beantwoorden?</summary>
+            <p>Neem vijf veelgestelde vragen en de bijbehorende pagina. Plak ze onder deze opdracht.</p>
+            <blockquote>Beantwoord elke vraag kort met alleen de webtekst hieronder. Citeer bij ieder antwoord de zin waarop je het baseert. Ontbreekt er informatie? Benoem dan wat een medewerker moet uitzoeken.</blockquote>
+            <p>Controleer de citaten. Welk antwoord zou u zo naar een gast sturen?</p>
+          </details>
+          <details id="same-question">
+            <summary>Waar ontbreken uitzonderingen?</summary>
+            <p>Op de site staat dat gasten om 15.00 uur kunnen inchecken. De receptie weet dat dit op zondag anders kan zijn. Laat AI met u meelezen.</p>
+            <blockquote>Lees de webtekst hieronder als een nieuwe gast. Bedenk drie situaties waarin een regel misschien anders uitpakt. Stel per situatie één vraag aan de receptie. Laat open wat je uit de tekst niet kunt afleiden.</blockquote>
+            <p>Laat de receptie de uitzonderingen controleren en werk de pagina bij.</p>
+          </details>
+          <details>
+            <summary>Kan een collega meteen verder?</summary>
+            <p>Schrijf een kort gesprek met een fictieve gast die een kinderbedje wil. Zet het onder deze opdracht.</p>
+            <blockquote>Leg aan de gast uit wat de receptie gaat controleren. Maak daarna een interne notitie met de vraag, de bekende gegevens en de openstaande punten. Bevestig alleen wat in het gesprek al is afgesproken.</blockquote>
+            <p>Kan uw collega de vraag oppakken zonder de gast in herhaling te laten vallen?</p>
+          </details>
+        </div>
+      </section>
+      <aside class="other"><div class="wrap"><img src="../press/boek.webp" width="1402" height="1122" alt="" loading="lazy"><div><p>Ook bij Vartani Studio</p><a href="#uitgeverij">Zelf je boek uitgeven <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></div></aside>
+    </article>
+    <article id="uitgeverij" tabindex="-1" aria-labelledby="book-title">
+      <section class="hero wrap">
+        <div>
+          <p class="label">Vartani Uitgeverij</p>
+          <h1 id="book-title">Je eigen boek.<br><em>Je eigen stem.</em></h1>
+          <p class="intro">Je wilt je boek zelf uitgeven. Vartani helpt je met de redactie, de flaptekst en de voorbereiding van je uitgave. AI leest mee. Jij kiest wat blijft.</p>
+          <div class="actions">
+            <a class="action" href="#redactie"><svg class="icon" aria-hidden="true"><use href="#pen"/></svg> Vergelijk de zinnen</a>
+            <a class="link" href="#uitgeven">Hoe werkt het? <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <figure>
+          <img src="../press/boek.webp" width="1402" height="1122" alt="Omslag van de fictieve roman De weg tussen plekken, met een zeilboot voor een havenstadje">
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#book"/></svg>“De eerste ansichtkaart bereikte haar toen ze al vertrokken was.”</figcaption>
+        </figure>
+      </section>
+
+      <section id="redactie" class="theatre">
+        <div class="wrap split">
+          <div>
+            <p class="label">Aan de redactietafel</p>
+            <h2>Bij welke zin lees jij verder?</h2>
+            <p>Neem de eerste alinea uit <em>De weg tussen plekken</em>. Wissel van openingszin en luister naar het ritme. Lees hem gerust hardop.</p>
+            <div class="choices" role="group" aria-label="Kies een openingszin" data-choices="redactie">
+              <button type="button" aria-pressed="true" aria-controls="origineel">Het origineel</button>
+              <button type="button" aria-pressed="false" aria-controls="kort">Korter en directer</button>
+              <button type="button" aria-pressed="false" aria-controls="spanning">Beginnen met een raadsel</button>
+            </div>
+            <small>Een fictief boek met vooraf geschreven redactievoorbeelden.</small>
+          </div>
+          <div class="proof page" aria-live="polite" aria-atomic="true">
+            <p class="byline"><svg class="icon" aria-hidden="true"><use href="#book"/></svg> De weg tussen plekken</p>
+            <div id="origineel">
+              <blockquote><mark>De eerste ansichtkaart bereikte haar toen ze al vertrokken was.</mark> Op de voorkant stond de haven in de winter. De boten lagen op hun zij. Alleen bij de bakker brandde nog licht.</blockquote>
+              <h3>Wat doet die zin?</h3>
+              <p>Het woord ‘eerste’ belooft dat er meer kaarten komen. En ‘bereikte’ laat de kaart bijna zelf op reis gaan.</p>
+            </div>
+            <div id="kort">
+              <blockquote><mark>Ze was al weg toen de eerste kaart kwam.</mark> Op de voorkant stond de haven in de winter. De boten lagen op hun zij. Alleen bij de bakker brandde nog licht.</blockquote>
+              <h3>Wat verandert er?</h3>
+              <p>Nu staat zij vooraan. Je hoort het iemand aan de keukentafel zeggen. Wel raak je het wat ouderwetse ‘ansichtkaart’ kwijt. Past dat juist bij haar, dan zou ik het laten staan.</p>
+            </div>
+            <div id="spanning">
+              <blockquote><mark>Het handschrift op de kaart was van haar vader. Die was al elf jaar dood.</mark> Op de voorkant stond de haven in de winter. De boten lagen op hun zij. Alleen bij de bakker brandde nog licht.</blockquote>
+              <h3>Hier verandert het verhaal</h3>
+              <p>Deze versie trekt je meteen naar binnen, maar verzint ook een vader en een sterfdatum. Staan die nergens in je manuscript? Dan is dit precies zo’n AI-voorstel dat je kunt schrappen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap split reading" id="uitgeven">
+        <div>
+          <p class="label">Uitgeven in eigen beheer</p>
+          <h2>Van de laatste punt naar je eerste lezer.</h2>
+          <p>Je kunt bij Vartani aankloppen met een map losse scènes of een manuscript dat al drie keer door je handen is gegaan. Je geeft het boek zelf uit en beslist bij elke stap mee.</p>
+          <a class="link" href="#boekplan">Waar sta jij nu? <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="index">
+          <details open>
+            <summary>De rode draad terugvinden</summary>
+            <p>We zetten per hoofdstuk op een rij wat de lezer te weten komt. Herkent je hoofdpersoon in hoofdstuk drie iemand die ze pas in hoofdstuk zes ontmoet? Dan kijken we samen of er een scène ontbreekt.</p>
+          </details>
+          <details>
+            <summary>Je manuscript redigeren</summary>
+            <p>AI kan herhalingen, tijdsprongen en onbedoelde stijlbreuken aanwijzen. We leggen de oorspronkelijke zin naast het voorstel. Soms wil je die herhaling gewoon houden. Juist die herhaling.</p>
+          </details>
+          <details>
+            <summary>Een flaptekst die iets openlaat</summary>
+            <p>Lees eens wat er gebeurt als je de laatste zin van de flaptekst weglaat. Bij ons voorbeeldboek zou dit genoeg kunnen zijn.</p>
+            <p><em>Iedere ochtend valt er een kaart op de mat in het huis dat ze net verlaten heeft. Steeds dezelfde haven. Steeds een dag dichter bij de winter waarin ze er voor het laatst was.</em></p>
+          </details>
+          <details>
+            <summary>Een papieren boek of een e-book</summary>
+            <p>We bespreken waar je lezers je boek straks vinden. Wil je een kleine oplage voor familie, een boek dat per bestelling wordt gedrukt of een digitale uitgave? Die keuze bepaalt welke bestanden en proeven je nodig hebt.</p>
+          </details>
+          <details>
+            <summary>De laatste controle</summary>
+            <p>Bij papier bekijk je een drukproef. Vallen de bladspiegel, de rug en het omslag uit zoals je had gedacht? Bij een e-book probeer je verschillende lettergroottes en controleer je de inhoudsopgave en hoofdstukovergangen.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="planner" id="boekplan">
+        <div class="wrap split">
+          <div>
+            <p class="label">Je persoonlijke boekplan</p>
+            <h2>Wat heeft jouw boek nu nodig?</h2>
+            <p>Maak je eigen stappenlijst. Je krijgt ook een schrijfopdracht die past bij jouw boek.</p>
+            <small>Je hoeft niets te uploaden. Je keuzes blijven in deze browser.</small>
+          </div>
+          <form data-plan="boek">
+            <fieldset>
+              <legend>Hoe ver ben je?</legend>
+              <label><input type="radio" name="stage" value="idea" checked>Losse stukken</label>
+              <label><input type="radio" name="stage" value="draft">Eerste versie af</label>
+              <label><input type="radio" name="stage" value="proof">Klaar voor de proef</label>
+            </fieldset>
+            <fieldset>
+              <legend>Wat schrijf je?</legend>
+              <label><input type="radio" name="genre" value="fiction" checked>Fictie</label>
+              <label><input type="radio" name="genre" value="memoir">Mijn levensverhaal</label>
+              <label><input type="radio" name="genre" value="guide">Een praktisch boek</label>
+            </fieldset>
+            <fieldset>
+              <legend>Hoe wil je het uitgeven?</legend>
+              <label><input type="radio" name="format" value="paper" checked>Op papier</label>
+              <label><input type="radio" name="format" value="digital">Als e-book</label>
+              <label><input type="radio" name="format" value="both">Allebei</label>
+              <label><input type="radio" name="format" value="later">Nog geen idee</label>
+            </fieldset>
+            <button type="submit" class="action">Bekijk mijn boekplan <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </form>
+        </div>
+      </section>
+
+      <section class="wrap split reading" id="schrijversvragen">
+        <div>
+          <p class="label">Vragen van schrijvers</p>
+          <h2>Wie heeft het laatste woord?</h2>
+          <p>Jij. Ook als de computer vindt dat die ene zin écht korter kan.</p>
+        </div>
+        <div class="index">
+          <details>
+            <summary>Moet mijn manuscript al af zijn?</summary>
+            <p>Nee. Met een inhoudsopgave, een paar scènes en een idee van je lezer kun je al een begin maken. Kies in het boekplan voor ‘Losse stukken’.</p>
+          </details>
+          <details>
+            <summary>Wat gebeurt er met mijn tekst?</summary>
+            <p>Deze pagina vraagt nergens om je manuscript. Voor een redactie spreken we eerst af welke fragmenten we gebruiken en welke hulpmiddelen daarbij passen. Vertel je over echte mensen? Dan bespreken we ook welke details je liever buiten een AI-tool houdt.</p>
+          </details>
+          <details>
+            <summary>Geeft Vartani mijn boek uit?</summary>
+            <p>Je bent zelf de uitgever. Vartani helpt je bij de tekst en bij de keuzes voor je uitgave. Je kiest zelf je drukker of publicatieplatform en bepaalt wanneer je boek verschijnt.</p>
+          </details>
+        </div>
+      </section>
+      <aside class="other"><div class="wrap"><img src="studio.webp" width="1402" height="1122" alt="" loading="lazy"><div><p>Ook bij Vartani Studio</p><a href="#ai">AI voor de reisbranche <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div></div></aside>
+    </article>
+    <noscript><p class="wrap">Zet JavaScript aan om een persoonlijk plan te maken. Alle voorbeelden staan hierboven.</p></noscript>
   </main>
-  <footer class="foot">
+  <footer>
     <div class="wrap">
-      <a class="brand" href="../index.html" aria-label="Vartani, naar home"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" stroke="currentColor" fill="none"/><path d="M25 10l-4 11-11 5 5-11Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#f8f6f0"/></svg>Vartani</a>
-      <p>Vartani Studio · conceptversie</p>
+      <a class="brand" href="../"><svg aria-hidden="true"><use href="#compass"/></svg>Vartani</a>
+      <a href="../#vartani" lang="en">Find a better way.</a>
+      <a class="company" href="#ai">Terug naar boven ↑</a>
+      <a class="writer" href="#uitgeverij">Terug naar boven ↑</a>
     </div>
   </footer>
-  <script>
-    const replies = {
-      checkin: {
-        title: 'Antwoord van de website',
-        answer: 'Je kunt vanaf 15.00 uur inchecken.',
-        reason: 'De aankomstpagina vermeldt de inchecktijd. De assistent kan direct antwoord geven.'
-      },
-      sunday: {
-        title: 'Eerst even navragen',
-        answer: 'Ik zie alleen de gewone inchecktijd. Ik vraag de receptie hoe laat je op zondag terechtkunt.',
-        reason: 'Op de aankomstpagina staat niets over zondag. De assistent gokt niet, maar vraagt het na. In de tweede werkvorm leest u hoe u zulke gaten opspoort.'
-      },
-      cot: {
-        title: 'Doorgegeven aan een mens',
-        answer: 'Ik vraag de receptie om te kijken of er tijdens je verblijf nog een kinderbedje vrij is.',
-        reason: 'Alleen de receptie kan de beschikbaarheid controleren. De assistent geeft de vraag door en laat de bevestiging aan de receptie over.'
-      }
-    };
-    const questions = document.querySelectorAll('[data-demo]');
-    const result = document.getElementById('ai-result');
-    function showAnswer(selected) {
-      const reply = replies[selected.dataset.demo];
-      questions.forEach(button => button.setAttribute('aria-pressed', String(button === selected)));
-      result.querySelector('strong').textContent = reply.title;
-      result.querySelector('.reply').textContent = reply.answer;
-      result.querySelector('.reason').textContent = reply.reason;
-    }
-    questions.forEach(button => button.addEventListener('click', () => showAnswer(button)));
-    showAnswer(questions[0]);
-
-    document.querySelectorAll('.guide > blockquote').forEach(prompt => {
-      const copy = document.createElement('button');
-      copy.type = 'button';
-      copy.className = 'copy';
-      copy.textContent = 'Kopieer opdracht';
-      const status = document.createElement('span');
-      status.setAttribute('role', 'status');
-      prompt.after(copy, status);
-      copy.addEventListener('click', async () => {
-        try {
-          await navigator.clipboard.writeText(prompt.textContent.trim());
-          status.textContent = 'Gekopieerd';
-        } catch {
-          const selection = window.getSelection();
-          selection.selectAllChildren(prompt);
-          status.textContent = 'Tekst geselecteerd. Kies ‘Kopiëren’.';
-        }
-      });
-    });
-  </script>
+  <template id="result">
+    <section class="plan" tabindex="-1">
+      <h3></h3>
+      <ol></ol>
+      <div class="actions">
+        <button type="button" class="action save">Bewaar als tekst</button>
+        <button type="button" class="link print">Print of bewaar als pdf</button>
+      </div>
+    </section>
+  </template>
 </body>
 </html>
