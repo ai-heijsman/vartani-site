@@ -81,7 +81,7 @@ function trial({topic,source,scope}) {
   };
   const sources = {
     web: 'Markeer op de website de zin die het antwoord onderbouwt. Spreek af wie die bijwerkt als de regels veranderen.',
-    desk: 'Breng in kaart welke gegevens uw systeem moet leveren. Test eerst met een fictieve reservering en alleen leestoegang.',
+    desk: 'Breng in kaart welke gegevens jullie systeem moet leveren. Test eerst met een fictieve reservering en alleen leestoegang.',
     team: 'Laat een ervaren collega het antwoord en de uitzonderingen opschrijven. Laat een tweede collega de tekst controleren voordat de assistent die gebruikt.'
   };
   const rules = {
@@ -90,11 +90,11 @@ function trial({topic,source,scope}) {
     one:'Laat de assistent alleen algemene informatie geven tot de boeking veilig is opgezocht. Laat een collega het persoonlijke antwoord controleren.'
   };
   const title = topic === 'change' ? 'Begin met een wijzigingsverzoek' :
-    source === 'team' ? 'Leg eerst de kennis van uw team vast' :
+    source === 'team' ? 'Leg eerst vast wat jullie al weten' :
     source === 'desk' || scope === 'one' ? 'Test eerst met een proefboeking' :
-    scope === 'some' ? 'Begin met één gerichte wedervraag' : 'Begin met één vraag op uw website';
+    scope === 'some' ? 'Begin met één gerichte wedervraag' : 'Begin met één vraag op je website';
   const steps = ['Stel de assistent de volgende vraag. ' + examples[topic], sources[source], rules[scope]];
-  if (topic === 'change') steps.push('Behandel een wijziging apart. Laat uw team prijs en beschikbaarheid controleren. Bevestig de wijziging pas na akkoord van de gast en controle in het boekingssysteem.');
+  if (topic === 'change') steps.push('Behandel een wijziging apart. Controleer samen met je team de prijs en beschikbaarheid. Bevestig de wijziging pas na akkoord van de gast en controle in het boekingssysteem.');
   steps.push('Herhaal de test met ' + variations[topic] + '. Ontbreekt het antwoord? Controleer of de vraag met een korte samenvatting bij de juiste collega terechtkomt.');
   return {title,steps};
 }
