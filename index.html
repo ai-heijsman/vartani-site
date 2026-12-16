@@ -7,83 +7,137 @@
   <meta name="description" content="Ontdek hoe Vartani AI inzet voor slimme websites, het uitgeven van je eigen boek en de talencursus van Globo Posta.">
   <title>Vartani Studio — Find a better way.</title>
   <link rel="icon" href="kompas.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="binnenplaats.css">
+  <script defer src="binnenplaats.js"></script>
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Vartani, naar home"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" stroke="currentColor" fill="none"/><path d="M25 10l-4 11-11 5 5-11Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#f8f6f0"/></svg>Vartani</a>
-      <nav class="nav" aria-label="Hoofdmenu">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="ai/index.html">Vartani AI</a>
-        <a href="ai/index.html#uitgeverij">Uitgeverij</a>
-        <a href="https://globo.vartanistudio.com/">Talencursus</a>
+<div id="binnenplaats">
+<svg width="0" height="0" aria-hidden="true" class="vault" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="bp-mark" viewBox="0 0 64 64"><g stroke-width="1.7"><path transform="rotate(-84 32 38)" d="M32 25v-7"/><path transform="rotate(-72 32 38)" d="M32 25v-12"/><path transform="rotate(-60 32 38)" d="M32 25v-7"/><path transform="rotate(-48 32 38)" d="M32 25v-12"/><path transform="rotate(-36 32 38)" d="M32 25v-7"/><path transform="rotate(-24 32 38)" d="M32 25v-12"/><path transform="rotate(-12 32 38)" d="M32 25v-7"/><path transform="rotate(0 32 38)" d="M32 25v-12"/><path transform="rotate(12 32 38)" d="M32 25v-7"/><path transform="rotate(24 32 38)" d="M32 25v-12"/><path transform="rotate(36 32 38)" d="M32 25v-7"/><path transform="rotate(48 32 38)" d="M32 25v-12"/><path transform="rotate(60 32 38)" d="M32 25v-7"/><path transform="rotate(72 32 38)" d="M32 25v-12"/><path transform="rotate(84 32 38)" d="M32 25v-7"/><path d="M22 38a10 10 0 0 1 20 0M3 38h58M9 43q12-1 23 14 11-15 23-14M32 57Q31 45 13 38M32 57Q33 45 51 38M24 39q6 4 8 11 2-7 8-11"/></g></symbol><symbol id="bp-lotus" viewBox="0 0 64 64"><g stroke-width="1.35"><path d="M32 50Q19 35 32 19Q45 35 32 50Z" transform="rotate(-57 32 50)"/><path d="M32 50Q19 35 32 19Q45 35 32 50Z" transform="rotate(-32 32 50)"/><path d="M32 50Q14 35 32 14Q50 35 32 50Z" transform="rotate(0 32 50)"/><path d="M32 50Q19 35 32 19Q45 35 32 50Z" transform="rotate(32 32 50)"/><path d="M32 50Q19 35 32 19Q45 35 32 50Z" transform="rotate(57 32 50)"/><path d="M30 50Q14 54 3 39q8-1 17 2M34 50q16 4 27-11-8-1-17 2M32 4v5M14 13l3 4m33-4-3 4"/></g></symbol><symbol id="bp-book" viewBox="0 0 48 48"><path d="M24 39Q14 32 3 35V9q12-1 21 6 9-7 21-6v26q-11-3-21 4ZM24 15v24M7 6q8-1 17 5 9-6 17-5M8 16q6 0 11 3M8 22q6 0 11 3M29 19q5-3 11-3M29 25q5-3 11-3"/></symbol><symbol id="bp-desk" viewBox="0 0 48 48"><path d="M8 32V10q0-2 2-2h27q3 0 3 2v22M4 33h40l-3 6H7l-3-6ZM20 36h8M14 23h3l3 3v-3h4q4 0 4-4v-1q0-4-4-4h-7q-4 0-4 4v2q0 2 1 3Z"/><path d="M35 10q0 5 5 6-5 0-5 6 0-6-5-6 5-1 5-6Z"/></symbol><symbol id="bp-post" viewBox="0 0 48 48"><rect x="4" y="9" width="40" height="30" rx="2"/><path d="M24 14v20m4-8h11m-11 5h9M4 30l7-9 5 6 3-3 5 6m5-16h10v7H29Z"/><circle cx="17" cy="17" r="2.5"/></symbol><symbol id="bp-east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol><symbol id="bp-north" viewBox="0 0 24 24"><path d="M5 19 19 5M6.5 5H19v12.5"/></symbol><symbol id="bp-down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol><symbol id="bp-menu" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol><symbol id="bp-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol><symbol id="bp-star" viewBox="0 0 24 24"><path d="M12 0C11 9 10 11 0 12c10 1 11 3 12 12 1-9 2-11 12-12C14 11 13 9 12 0" fill="currentColor" stroke="none"/></symbol><symbol id="bp-dev" viewBox="0 0 1890 920"><g transform="translate(45 900) scale(1 -1)" fill="currentColor" stroke="none"><path d="M237 119Q188 119 157 137Q126 155 98 181Q71 207 55 239Q39 271 39 308Q39 352 61.5 384Q84 416 119 433.5Q154 451 193 451Q245 451 281.5 434.5Q318 418 343 399L343 555L0 555L-40 612L-40 623L503 623L543 564L543 555L418 555L418 -6L408 -6L343 42L343 159Q323 142 296 130.5Q269 119 237 119ZM106 271Q106 238 129.5 212Q153 186 199 186Q240 186 277 208.5Q314 231 343 267L343 350Q293 383 234 383Q193 383 164.5 366Q136 349 121 323.5Q106 298 106 271Z" transform="translate(0 0)"/><path d="M232 -13Q204 9 172.5 39Q141 69 113.5 104.5Q86 140 68.5 181Q51 222 51 267Q51 320 77 356.5Q103 393 146.5 412Q190 431 241 431Q278 431 314 427Q350 423 377 418L377 555L0 555L-40 613L-40 623L538 623L578 564L578 555L453 555L453 -6L443 -6L377 42L377 354Q355 356 323.5 358Q292 360 261 360Q194 360 161.5 325Q129 290 129 237Q129 197 148 158Q167 119 197.5 84.5Q228 50 263 21Z" transform="translate(503 0)"/><path d="M-86 615L-125 615Q-159 658 -178.5 697Q-198 736 -198 779Q-198 825 -168.5 855.5Q-139 886 -90 886Q-43 886 -14 862Q15 838 32 809L12 792Q-3 806 -21 813Q-39 820 -57 820Q-91 820 -111.5 797.5Q-132 775 -132 737Q-132 705 -118.5 673Q-105 641 -86 615Z" transform="translate(1039 1)"/><path d="M142 187Q113 187 86 205.5Q59 224 42.5 251.5Q26 279 26 305Q26 333 45.5 352Q65 371 111 371Q161 371 211 367Q261 363 299.5 358Q338 353 353 350L353 555L0 555L-40 612L-40 623L513 623L553 564L553 555L428 555L428 -6L418 -6L353 42L353 290Q334 292 295.5 293.5Q257 295 214 295Q205 295 198 295Q191 295 182 294Q184 285 185.5 269.5Q187 254 187 237Q187 218 177 202.5Q167 187 142 187Z" transform="translate(1041 0)"/><path d="M151 -6L86 42L86 555L0 555L-40 613L-40 623L111 623Q83 715 42 767Q1 819 -51 819Q-89 819 -111 797Q-133 775 -133 733Q-133 705 -118.5 670.5Q-104 636 -79 611L-119 611Q-139 626 -158.5 650Q-178 674 -191 704.5Q-204 735 -204 768Q-204 821 -171.5 858Q-139 895 -81 895Q-29 895 10 868.5Q49 842 77 800.5Q105 759 124 712Q143 665 155 623L246 623L286 564L286 555L161 555L161 -6Z" transform="translate(1554 0)"/></g></symbol><symbol id="bp-compass" viewBox="0 0 100 100"><g stroke-width=".92"><path transform="rotate(0 50 50)" d="M50 20v-9"/><path transform="rotate(11.25 50 50)" d="M50 20v-4"/><path transform="rotate(22.5 50 50)" d="M50 20v-9"/><path transform="rotate(33.75 50 50)" d="M50 20v-4"/><path transform="rotate(45 50 50)" d="M50 20v-9"/><path transform="rotate(56.25 50 50)" d="M50 20v-4"/><path transform="rotate(67.5 50 50)" d="M50 20v-9"/><path transform="rotate(78.75 50 50)" d="M50 20v-4"/><path transform="rotate(90 50 50)" d="M50 20v-9"/><path transform="rotate(101.25 50 50)" d="M50 20v-4"/><path transform="rotate(112.5 50 50)" d="M50 20v-9"/><path transform="rotate(123.75 50 50)" d="M50 20v-4"/><path transform="rotate(135 50 50)" d="M50 20v-9"/><path transform="rotate(146.25 50 50)" d="M50 20v-4"/><path transform="rotate(157.5 50 50)" d="M50 20v-9"/><path transform="rotate(168.75 50 50)" d="M50 20v-4"/><path transform="rotate(180 50 50)" d="M50 20v-9"/><path transform="rotate(191.25 50 50)" d="M50 20v-4"/><path transform="rotate(202.5 50 50)" d="M50 20v-9"/><path transform="rotate(213.75 50 50)" d="M50 20v-4"/><path transform="rotate(225 50 50)" d="M50 20v-9"/><path transform="rotate(236.25 50 50)" d="M50 20v-4"/><path transform="rotate(247.5 50 50)" d="M50 20v-9"/><path transform="rotate(258.75 50 50)" d="M50 20v-4"/><path transform="rotate(270 50 50)" d="M50 20v-9"/><path transform="rotate(281.25 50 50)" d="M50 20v-4"/><path transform="rotate(292.5 50 50)" d="M50 20v-9"/><path transform="rotate(303.75 50 50)" d="M50 20v-4"/><path transform="rotate(315 50 50)" d="M50 20v-9"/><path transform="rotate(326.25 50 50)" d="M50 20v-4"/><path transform="rotate(337.5 50 50)" d="M50 20v-9"/><path transform="rotate(348.75 50 50)" d="M50 20v-4"/><circle cx="50" cy="50" r="27"/><path d="M50 24v52M24 50h52M32 32l36 36m0-36L32 68"/><path d="M50 21 55 45 79 50 55 55 50 79 45 55 21 50 45 45Z" fill="var(--color-paper)"/><path d="M50 21V50l5-5ZM79 50H50l5 5ZM50 79V50l-5 5ZM21 50H50l-5-5Z" fill="currentColor" stroke="none"/><circle cx="50" cy="50" r="3.2" fill="var(--color-paper)"/></g></symbol></defs></svg>
+<div role="region" class="world studio" id="home" aria-label="Vartani Studio">
+  <header class="mast">
+    <div class="inner">
+      <a class="brand" href="#home" aria-label="Vartani Studio, naar boven"><svg class="symbol " viewBox="0 0 64 64" aria-hidden="true"><use href="#bp-mark"/></svg><span>Vartani <i>Studio</i></span></a>
+      <nav class="menu" id="menu-v" aria-label="Vartani Studio">
+        <a href="#websites">Vartani AI</a>
+        <a href="#boeken">Uitgeverij</a>
+        <a href="#naam">Over Vartani</a>
       </nav>
+      <div class="shortcuts">
+        <a href="https://globo.vartanistudio.com/" class="sister">Globo Posta <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-north"/></svg></a>
+        <button type="button" class="hamb" aria-controls="menu-v" aria-expanded="false" aria-label="Menu van Vartani"><svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-menu"/></svg><svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-close"/></svg></button>
+      </div>
     </div>
   </header>
   <main>
-    <section class="intro">
-      <div class="wrap intro-grid">
-        <div>
-          <p class="tag">Vartani Studio</p>
-          <h1 lang="en">Find a <br>better <em>way.</em></h1>
-          <p class="large">Bij Vartani helpt AI je de juiste woorden te vinden. Voor je website, je eigen boek of een gesprek op reis.</p>
-          <a class="button" href="#explore">Ontdek hoe het werkt</a>
+    <section class="court" aria-labelledby="kop-v">
+      <div class="leaflight" aria-hidden="true"><img src="hof/atelier.avif" alt="" width="1402" height="1122"></div>
+      <div class="inner rise">
+        <div class="lead">
+          <h1 id="kop-v">Er is altijd<br>een weg.</h1>
+          <p>AI beantwoordt gastvragen, leest je boek en oefent Italiaans met je.</p>
+          <div class="options">
+            <a href="#routes" class="action">Ontdek de studio <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-down"/></svg></a>
+            <a class="more" href="#naam">Waarom Vartani?</a>
+          </div>
         </div>
-        <nav class="atlas" aria-label="Het Vartani-kompas">
-          <svg viewBox="0 0 540 485" aria-hidden="true">
-<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#e9f4d0" stroke-opacity=".15"/></pattern></defs>
-<path fill="url(#grid)" d="M0 0h540v485H0z"/>
-<g fill="none" stroke="#8eb7a7" stroke-width="1" opacity=".75"><circle cx="270" cy="234" r="167"/><circle cx="270" cy="234" r="144"/><circle cx="270" cy="234" r="96"/><path d="M270 50v368M86 234h368m-310-126 252 252m0-252L144 360"/><path d="M-20 240C65 246 58 122 143 122S246 94 322 120S522 179 443 274S364 362 289 373S143 341 108 403S45 460 -6 452" stroke="#f4cd8a" stroke-dasharray="4 6" stroke-width="2"/></g>
-<g><path fill="#f4cd8a" d="M331 151l-43 97-84 72 45-99z"/><path fill="#92c3ac" d="M331 151l-43 97-18-14zM204 320l45-99 21 13z"/><circle cx="270" cy="234" r="7" fill="#153c35" stroke="#ffe0a6" stroke-width="2"/></g>
+        <figure class="portal">
+          <div class="arch">
+            <img class="scene" src="hof/atelier.avif" width="1402" height="1122" alt="Bij een open raam aan de kust liggen een schrift, een laptop en een landkaart in de zon." fetchpriority="high">
+          </div>
+          <a class="seal" href="#naam" aria-label="Find a better way. Lees het verhaal achter Vartani.">
+            <svg class="seal-letters" viewBox="0 0 120 120" aria-hidden="true">
+              <defs><path id="v-top" d="M14 60a46 46 0 1 1 92 0"/><path id="v-base" d="M7 60a53 53 0 0 0 106 0"/></defs>
+              <text lang="en"><textPath href="#v-top" startOffset="50%" text-anchor="middle">Find a better way.</textPath></text>
+              <text><textPath href="#v-base" startOffset="50%" text-anchor="middle">Vartani</textPath></text>
+            </svg>
+            <svg class="symbol " viewBox="0 0 100 100" aria-hidden="true"><use href="#bp-compass"/></svg> <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-star"/></svg> <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-star"/></svg>
+          </a>
+          <span class="glint"><svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-star"/></svg></span>
+        </figure>
+      </div>
+    </section>
+    <div id="explore"></div>
+      <nav class="passage night" aria-label="Ontdek de studio" id="routes">
+        <div class="inner">
+          <a href="#websites"><svg class="symbol " viewBox="0 0 48 48" aria-hidden="true"><use href="#bp-desk"/></svg><span>Vartani AI<small><span class="wide-copy">Antwoord op gastvragen</span><span class="short-copy">Gastvragen</span></small></span><svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-down"/></svg></a>
+          <a href="#boeken"><svg class="symbol " viewBox="0 0 48 48" aria-hidden="true"><use href="#bp-book"/></svg><span>Uitgeverij<small><span class="wide-copy">Zelf je boek uitgeven</span><span class="short-copy">Boeken</span></small></span><svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-down"/></svg></a>
+          <a href="https://globo.vartanistudio.com/"><svg class="symbol " viewBox="0 0 48 48" aria-hidden="true"><use href="#bp-post"/></svg><span>Globo Posta<small><span class="wide-copy">Een taal leren op reis</span><span class="short-copy">Talencursus</span></small></span><svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-north"/></svg></a>
+        </div>
+      </nav>
+      <section class="receptie inner" id="websites" aria-labelledby="balie">
+        <div class="inquiry">
+          <h2 id="balie">De receptie sluit.<br>De vragen blijven.</h2>
+          <p>Vraag het de AI-assistent.</p>
+          <div class="askList" role="group" aria-label="Stel een gastvraag">
+            <button type="button" aria-pressed="true" data-ask="0">Kan ik om 22.00 uur aankomen? <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-east"/></svg></button>
+            <button type="button" aria-pressed="false" data-ask="1">Zondag inchecken, vanaf hoe laat? <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-east"/></svg></button>
+            <button type="button" aria-pressed="false" data-ask="2">Kan er een kinderbedje bij? <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-east"/></svg></button>
+          </div>
+        </div>
+        <div class="answer">
+          <div class="quotation" aria-live="polite">
+            <blockquote id="response">Ja, je toegangscode werkt tot 23.00 uur. Je sleutel ligt in het kluisje naast de receptie.</blockquote>
+            <p id="reason">Volgens de aankomstpagina.</p>
+          </div>
+          <p class="fine">Uitgeschreven voorbeeld voor een fictieve camping.</p>
+        </div>
+        <a class="read-on" href="ai/index.html#check">Doe de AI-check <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-north"/></svg></a>
+      </section>
+      <section class="press" id="boeken" aria-labelledby="lees">
+        <div class="inner">
+          <figure class="cover">
+            <img src="hof/roman.avif" loading="lazy" width="760" height="608" alt="De weg tussen plekken, een fictieve roman van de voorbeeldredactie.">
+          </figure>
+          <div class="read">
+            <h2 id="lees">Bij welke zin<br>lees jij verder?</h2>
+            <p>Eén fictieve roman, drie openingszinnen. Jij kiest.</p>
+            <div class="switches" role="group" aria-label="Kies een openingszin">
+              <button type="button" data-edit="0" aria-pressed="true">Origineel</button>
+              <button type="button" data-edit="1" aria-pressed="false">Korter</button>
+              <button type="button" data-edit="2" aria-pressed="false">Meer spanning</button>
+            </div>
+            <div class="prose" aria-live="polite">
+              <blockquote id="first">De eerste ansichtkaart bereikte haar toen ze al vertrokken was.</blockquote>
+              <p id="voice">‘De eerste’ belooft dat er meer kaarten komen.</p>
+            </div>
+            <a class="read-on" href="ai/index.html#boekplan">Maak je boekplan <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-north"/></svg></a>
+          </div>
+        </div>
+      </section>
+      <div id="vartani"></div>
+      <section class="naam night" id="naam" aria-labelledby="weg">
+        <div class="inner">
+          <div class="etymon">
+            <svg class="symbol " viewBox="0 0 64 64" aria-hidden="true"><use href="#bp-lotus"/></svg>
+            <span class="type-mark" lang="hi" role="img" aria-label="वर्तनी, vartanī"><svg class="symbol " viewBox="0 0 1890 920" aria-hidden="true"><use href="#bp-dev"/></svg></span>
+            <span class="motto" lang="en">Find a better way.</span>
+          </div>
+          <div class="word">
+            <h2 id="weg">Soms is één woord de kortste weg naar elkaar.</h2>
+            <p>In het <a href="https://sanskrit.uohyd.ac.in/SKT/MW/229.html" rel="noopener noreferrer" target="_blank">Sanskriet</a> betekent <i lang="sa-Latn">vartanī</i> onder meer ‘pad’. In het <a href="https://www.collinsdictionary.com/dictionary/hindi-english/वर्तनी">Hindi</a> betekent het ‘spelling’.</p>
+            <p>In Marseille zeg je voorzichtig <i lang="fr">bonjour</i>. Iemand schuift een stoel bij. Ineens zit je samen aan de koffie.</p>
+          </div>
+        </div>
+      </section>
+      <section class="haven inner" aria-labelledby="uitnodiging-v">
+        <div>
+          <h2 id="uitnodiging-v">Een kaart uit Marseille.</h2>
+          <p>Kathleen zit aan de haven. Waar drink jij je koffie?</p>
+          <a class="action" href="https://globo.vartanistudio.com/?reisgenoot=kathleen">Open de ansichtkaart <svg class="symbol " viewBox="0 0 24 24" aria-hidden="true"><use href="#bp-east"/></svg></a>
+        </div>
+        <figure class="harbour"><img id="kathleen" src="hof/vieux-port.avif" loading="lazy" width="840" height="840" alt="Kathleen kijkt over haar leesbril aan de Vieux-Port in Marseille."></figure>
+      </section>
 
-<g fill="#d6e8d8" font-size="16" font-family="system-ui"><text text-anchor="middle" x="270" y="46">N</text><text x="483" y="240">O</text><text x="62" y="240">W</text><text text-anchor="middle" x="270" y="440">Z</text></g></svg>
-          <a class="pin websites" href="ai/index.html">Websites</a>
-          <a class="pin books" href="ai/index.html#uitgeverij">Boeken</a>
-          <a class="pin languages" href="https://globo.vartanistudio.com/">Talencursus</a>
-        </nav>
-      </div>
-    </section>
-    <section class="depart wrap" id="explore" aria-labelledby="explore-title">
-      <div class="sect"><h2 id="explore-title">Wat wil je doen?</h2></div>
-      <div class="cards">
-        <a class="card ai" href="ai/index.html">
-          <span class="tag">Vartani AI</span>
-          <h3>Je website slimmer maken</h3>
-          <p>Een gast wil weten hoe laat hij kan inchecken. De AI-assistent op je website zoekt het antwoord in jouw informatie en schakelt je team in als dat nodig is.</p>
-          <span class="cta">Probeer de assistent</span>
-        </a>
-        <a class="card press" href="ai/index.html#uitgeverij">
-          <span class="tag">Vartani Uitgeverij</span>
-          <h3>Je eigen boek uitgeven</h3>
-          <p>Je manuscript ligt klaar. AI leest mee, wijst je op onduidelijke passages en helpt je met de flaptekst. Jij kiest wat er in druk verschijnt.</p>
-          <span class="cta">Kijk mee met de redactie</span>
-        </a>
-        <a class="card globo" href="https://globo.vartanistudio.com/">
-          <span class="tag">Globo Posta</span>
-          <h3>Een talencursus volgen</h3>
-          <p>Je wilt in Marseille een koffie bestellen. Oefen alvast met je reisgenoot. AI luistert naar je opname en geeft tips over je uitspraak.</p>
-          <span class="cta">Open Globo Posta</span>
-        </a>
-      </div>
-    </section>
-    <section class="meaning wrap" id="vartani" aria-labelledby="name-title">
-      <div>
-        <p class="tag">De naam Vartani</p>
-        <h2 id="name-title">Soms is één woord de kortste weg naar elkaar.</h2>
-      </div>
-      <div class="story">
-        <p>In het Sanskriet betekent <em lang="sa-Latn">vartanī</em> ‘weg’. In het Hindi betekent hetzelfde woord ‘spelling’.</p>
-        <p>Een antwoord op je website helpt iemand verder. Een zin uit je boek reist jaren mee in het hoofd van een lezer. En na één voorzichtig <em lang="fr">bonjour</em> schuift iemand op een terras in Marseille een stoel voor je bij.</p>
-        <p>AI helpt je de woorden te vinden. De rest gebeurt tussen mensen.</p>
-      </div>
-    </section>
   </main>
-  <footer class="foot">
-    <div class="wrap">
-      <a class="brand" href="index.html" aria-label="Vartani, naar home"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" stroke="currentColor" fill="none"/><path d="M25 10l-4 11-11 5 5-11Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#f8f6f0"/></svg>Vartani</a>
-      <p>Vartani Studio</p>
+  <footer class="end">
+    <div class="inner">
+      <a class="brand" href="#home"><svg class="symbol " viewBox="0 0 64 64" aria-hidden="true"><use href="#bp-mark"/></svg><span>Vartani <i>Studio</i></span></a>
+      <nav aria-label="Voetmenu Vartani">
+        <a href="ai/index.html">Vartani AI</a><a href="ai/index.html#uitgeverij">Uitgeverij</a><a href="https://globo.vartanistudio.com/">Globo Posta</a>
+      </nav>
     </div>
   </footer>
+</div>
+</div>
 </body>
 </html>
