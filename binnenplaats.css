@@ -417,3 +417,14 @@ html,body{overflow-x:clip;margin:0;background:var(--color-paper);color:var(--col
 }
 .passage.solo .inner{grid-template-columns:minmax(0,1fr);justify-items:center}
 .passage.solo a{padding-inline:1.04cqw}
+
+/* Overgangsbalk rustiger, zoals KORE (18-12): gedempt grijsgroen, één regel per onderdeel, korte scheidingslijn, geen pijlen. */
+.passage.night{background:oklch(44% .026 170)}
+.passage .inner{padding-block:clamp(.9rem,1.6cqw,1.45rem)}
+.passage a,.passage a:first-child,.passage a:last-child{justify-content:center;padding-inline:2cqw}
+.passage a small,.passage a .symbol:last-child{display:none}
+.passage a>span{font-size:clamp(1rem,1.3cqw,1.28rem);font-weight:470}
+.passage a .symbol{width:clamp(1.55rem,2.1cqw,2.1rem);stroke-width:1.2}
+.passage a+a{border-left:0;position:relative}
+.passage a+a::before{content:"";position:absolute;left:0;top:50%;height:2.2em;transform:translateY(-50%);border-left:1px solid color-mix(in srgb,white 27%,transparent)}
+.passage a:is(:hover,:focus-visible)>span{text-decoration:underline;text-underline-offset:.3em;text-decoration-color:var(--color-gold)}
