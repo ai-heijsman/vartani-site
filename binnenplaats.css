@@ -415,3 +415,5 @@ html,body{overflow-x:clip;margin:0;background:var(--color-paper);color:var(--col
   .answer{padding:var(--space-lg)}
   .end nav{gap:var(--space-md)}
 }
+.passage.solo .inner{grid-template-columns:minmax(0,1fr);justify-items:center}
+.passage.solo a{padding-inline:1.04cqw}

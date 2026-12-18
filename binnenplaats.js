@@ -31,6 +31,7 @@
   // De boog toont bij het kiezen alvast het boek of de reisgenoot.
   const arch=one('.studio .arch');
   for(const [selector,source,kind] of [['#boeken','.cover img','book'],['https://globo.vartanistudio.com/',null,'reader']]){
+    if(!arch||(source&&!one(source)))continue;
     const still=new Image();
     still.className='scene glimpse '+kind;still.alt='';still.setAttribute('aria-hidden','true');
     still.src=source?one(source).src:'hof/granita.avif';arch.append(still);
@@ -45,6 +46,7 @@
       for(const event of ['pointerleave','blur','click'])a.addEventListener(event,()=>still.classList.remove('active'));
     }
   }
+  if(one('#response')){
   const questions=[
     [one('#response').textContent,one('#reason').textContent],
     ['Inchecken kan vanaf 15.00 uur. Of dat ook op zondag geldt, vraag ik voor je na bij de receptie.','De site noemt zondag niet apart.'],
@@ -64,4 +66,5 @@
   }
   bindSet('[data-ask]',questions,'#response','#reason','.quotation');
   bindSet('[data-edit]',book,'#first','#voice','.prose');
+  }
 })();
