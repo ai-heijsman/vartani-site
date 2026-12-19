@@ -2,7 +2,6 @@
   'use strict';
   const root=document.getElementById('binnenplaats');
   const one=(s,host=root)=>host.querySelector(s),all=(s,host=root)=>[...host.querySelectorAll(s)];
-  const txt=(sel,value)=>{one(sel).textContent=value};
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
   const menus=all('.hamb');
   function menu(b,isOpen){
@@ -28,43 +27,92 @@
     void nodes[0].offsetWidth;
     for(const node of nodes)node.classList.add('swapped');
   }
-  // De boog toont bij het kiezen alvast het boek of de reisgenoot.
-  const arch=one('.studio .arch');
-  for(const [selector,source,kind] of [['#boeken','.cover img','book'],['https://globo.vartanistudio.com/',null,'reader']]){
-    if(!arch||(source&&!one(source)))continue;
-    const still=new Image();
-    still.className='scene glimpse '+kind;still.alt='';still.setAttribute('aria-hidden','true');
-    still.src=source?one(source).src:'hof/granita.avif';arch.append(still);
-    for(const a of all('.studio :is(.mast,.passage) a[href="'+selector+'"]')){
-      function preview(){
-        if(one('.studio .menu').classList.contains('is-open'))return;
-        still.src=source?one(source).src:'hof/granita.avif';
-        still.classList.add('active');
+  const film=one('#kathleen');
+  const start=one('.film .speel');
+  const filmFrame=one('.film');
+  const tip=one('#koffietip');
+  if(film.canPlayType('video/mp4')){
+    const sound=one('.film .geluid');
+    let inView=false,autoStart=true;
+    function standby(again=false){
+      film.controls=false;
+      start.hidden=false;
+      sound.hidden=true;
+      one('b',start).textContent=again?'Speel opnieuw':'Speel video af';
+      filmFrame.classList.remove('actief');
+    }
+    function controls(){
+      film.controls=true;
+      start.hidden=true;
+      sound.hidden=!film.muted;
+      filmFrame.classList.add('actief');
+    }
+    async function play(automatic){
+      autoStart=false;
+      try{
+        await film.play();
+      }catch(error){
+        if(error.name==='AbortError')return;
+        if(error.name==='NotAllowedError'){
+          if(automatic&&!film.muted&&inView&&!document.hidden){
+            film.muted=true;
+            return play(true);
+          }
+          standby();
+          return;
+        }
+        standby();
+        tip.textContent='De video start niet. Je kunt het gesprek hieronder meelezen.';
+        one('.koffiekeuze details').open=true;
       }
-      a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')preview()});
-      a.addEventListener('focus',()=>{if(a.matches(':focus-visible'))preview()});
-      for(const event of ['pointerleave','blur','click'])a.addEventListener(event,()=>still.classList.remove('active'));
+    }
+    standby();
+    start.onclick=sound.onclick=event=>{
+      const keyboard=event.currentTarget.matches(':focus-visible');
+      film.muted=false;
+      if(film.currentTime)film.currentTime=0;
+      controls();
+      if(keyboard)film.focus({preventScroll:true});
+      play(false);
+    };
+    film.onplay=controls;
+    film.onvolumechange=()=>{sound.hidden=!start.hidden||!film.muted};
+    film.onended=()=>{
+      const focused=document.activeElement===film;
+      standby(true);
+      if(focused)start.focus({preventScroll:true});
+    };
+    // Begin pas bij het filmpje. Hervat alleen als de pagina zelf pauzeerde.
+    function syncFilm(){
+      if(inView&&!document.hidden){
+        if(autoStart)play(true);
+      }else if(!film.paused){
+        film.pause();
+        autoStart=true;
+      }
+    }
+    if('IntersectionObserver' in window){
+      const nearby=new IntersectionObserver(([entry])=>{
+        if(!entry.isIntersecting)return;
+        film.preload='auto';
+        nearby.disconnect();
+      },{rootMargin:'500px 0px'});
+      nearby.observe(film);
+      new IntersectionObserver(([entry])=>{
+        if(entry.intersectionRatio>=0.65)inView=true;
+        else if(entry.intersectionRatio<0.25)inView=false;
+        syncFilm();
+      },{threshold:[0.25,0.65]}).observe(film);
+      document.addEventListener('visibilitychange',syncFilm);
     }
   }
-  if(one('#response')){
-  const questions=[
-    [one('#response').textContent,one('#reason').textContent],
-    ['Inchecken kan vanaf 15.00 uur. Of dat ook op zondag geldt, vraag ik voor je na bij de receptie.','De site noemt zondag niet apart.'],
-    ['Ik geef je vraag door aan de receptie. Het team kijkt morgenochtend of er nog een bedje vrij is.','De receptie bevestigt de reservering.']
-  ];
-  const book=[
-    [one('#first').textContent,one('#voice').textContent],
-    ['Ze was al weg toen de eerste kaart kwam.','Nu staat zij vooraan. Je hoort het iemand aan de keukentafel zeggen. Wel raak je het wat ouderwetse ‘ansichtkaart’ kwijt.'],
-    ['Het handschrift op de kaart was van haar vader. Die was al elf jaar dood.','Deze versie verzint een vader en een sterfdatum. Staan die nergens in je manuscript? Dan kun je dit AI-voorstel schrappen.']
-  ];
-  function bindSet(selector,examples,heading,body,region){
-    const group=all(selector);
-    group.forEach((button,i)=>button.onclick=()=>{
-      pressed(group,i);
-      txt(heading,examples[i][0]);txt(body,examples[i][1]);fresh(one(region));
-    });
-  }
-  bindSet('[data-ask]',questions,'#response','#reason','.quotation');
-  bindSet('[data-edit]',book,'#first','#voice','.prose');
-  }
+  const places=all('[data-plek]');
+  one('.terras').hidden=false;
+  places.forEach((button,i)=>button.onclick=()=>{
+    pressed(places,i);
+    tip.textContent=button.dataset.plek==='terras'
+      ?'Precies! ‘En terrasse, merci’ betekent ‘Op het terras, graag’.'
+      :'Met ‘au comptoir’ kies je de bar. Hoe vraag je om een plekje buiten?';
+    fresh(tip);
+  });
 })();

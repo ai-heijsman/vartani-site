@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <g id="blad">
+      <path d="M0 0Q24 -21 90 -7Q55 9 0 0" fill="currentColor"/>
+      <path d="M0 0Q41 -3 90 -7Q53 10 0 0" fill="#d1c88e" opacity=".38"/>
+      <path d="M0 0Q34 -2 73 -6" fill="none" stroke="#e8ddae" stroke-width=".8"/>
+    </g>
+    <radialGradient id="vrucht" cx=".28" cy=".2" r=".9">
+      <stop stop-color="#99a071"/><stop offset="1" stop-color="#475435"/>
+    </radialGradient>
+    <ellipse id="olijf" cy="12" rx="8" ry="13" fill="url(#vrucht)"/>
+  </defs>
+  <g opacity=".82">
+    <g stroke="#857748" fill="none" stroke-linecap="round">
+      <path d="M-19 -5Q67 54 151 71T286 81" stroke-width="3"/>
+      <path d="M17 17Q87 72 87 213M66 79Q113 125 165 135M137 69Q184 85 213 130M76 45Q122 17 194 29" stroke-width="2"/>
+    </g>
+    <g color="#5e714a">
+      <use href="#blad" transform="translate(82 42) rotate(-35) scale(1.09 1.16)"/>
+      <use href="#blad" transform="translate(76 49) rotate(33) scale(.8 .89)"/>
+      <use href="#blad" transform="translate(111 115) rotate(58) scale(1.07 1.33)"/>
+      <use href="#blad" transform="translate(87 174) rotate(61) scale(.87 1.2)"/>
+      <use href="#blad" transform="translate(86 191) rotate(114) scale(1.2 1.55)"/>
+      <use href="#blad" transform="translate(242 81) rotate(-12) scale(.97 .91)"/>
+      <use href="#blad" transform="translate(206 79) rotate(38) scale(.72 .95)"/>
+      <use href="#blad" transform="translate(14 16) rotate(83) scale(1.52 1.95)"/>
+      <use href="#blad" transform="translate(36 28) rotate(-8) scale(1.15 1.18)"/>
+    </g>
+    <g color="#88925d">
+      <use href="#blad" transform="translate(149 26) rotate(14) scale(.95 .91)"/>
+      <use href="#blad" transform="translate(184 29) rotate(-13) scale(.89 .71)"/>
+      <use href="#blad" transform="translate(120 63) rotate(-8) scale(1.02 .96)"/>
+      <use href="#blad" transform="translate(81 120) rotate(121) scale(1.17 1.55)"/>
+      <use href="#blad" transform="translate(151 134) rotate(31) scale(.87 .94)"/>
+      <use href="#blad" transform="translate(126 122) rotate(7) scale(.72 .92)"/>
+      <use href="#blad" transform="translate(198 111) rotate(60) scale(.86 .95)"/>
+      <use href="#blad" transform="translate(257 82) rotate(14) scale(.96 .87)"/>
+      <use href="#blad" transform="translate(49 53) rotate(83) scale(1.13 1.42)"/>
+      <use href="#blad" transform="translate(86 206) rotate(89) scale(.82 .8)"/>
+    </g>
+    <use href="#olijf" transform="translate(76 101) rotate(22)"/>
+    <use href="#olijf" transform="translate(80 105) rotate(-16)"/>
+    <use href="#olijf" transform="translate(162 78) rotate(-19) scale(.86)"/>
+    <use href="#olijf" transform="translate(174 86) rotate(15) scale(.75)"/>
+    <use href="#olijf" transform="translate(87 178) rotate(-4) scale(.86)"/>
+  </g>
+</svg>
